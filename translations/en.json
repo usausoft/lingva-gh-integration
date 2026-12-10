@@ -8,5 +8,8 @@
   },
   "preserve": {
     "sentinel": "Keep this unrelated key unchanged."
+  },
+  "productionAcceptance": {
+    "run48628648448": "Disposable production worker acceptance 48628648448"
   }
 }
