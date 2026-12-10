@@ -8,5 +8,8 @@
   },
   "preserve": {
     "sentinel": "Keep this unrelated key unchanged."
+  },
+  "productionAcceptance": {
+    "bilingual48628648448": "Production bilingual acceptance 48628648448"
   }
 }
