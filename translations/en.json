@@ -8,5 +8,8 @@
   },
   "preserve": {
     "sentinel": "Keep this unrelated key unchanged."
+  },
+  "stageAcceptance": {
+    "e549ba79e4ad42be8d756cc03b2628a3": "Disposable stage worker acceptance"
   }
 }
