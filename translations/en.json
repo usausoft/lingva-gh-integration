@@ -8,5 +8,8 @@
   },
   "preserve": {
     "sentinel": "Keep this unrelated key unchanged."
+  },
+  "qa": {
+    "githubSync20261220124331": "Staging GitHub sync verification 20261220124331"
   }
 }
